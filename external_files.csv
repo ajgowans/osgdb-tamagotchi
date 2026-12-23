@@ -1,5 +1,4 @@
 Path,URL,Size in bytes (optional but recommended),MD5 Hash (optional but recommended),Filter Terms (optional),Overwrite (optional),Comments (optional)
-_Other/Tamagotchi (Play).mgl,https://archive.org/download/osgdb/osgdb-tamagotchi-2026-12-22.zip/_Other%2FTamagotchi%20%28Play%29.mgl,134,6eb23c91385b3d67fe64718579806c30,Tamagotchi,,Tamagotchi P1 launcher
 games/Tamagotchi/boot1.rom,https://archive.org/download/osgdb/osgdb-tamagotchi-2026-12-22.zip/Tamagotchi%2Fboot1.rom,259200,02f93e5fc224045d2213b5e0fe87f58b,Tamagotchi,,Tamagotchi P1
 games/Tamagotchi/boot2.rom,https://archive.org/download/osgdb/osgdb-tamagotchi-2026-12-22.zip/Tamagotchi%2Fboot2.rom,20000,e37f7d2c0e555660e258ac13b1f4c780,Tamagotchi,,Tamagotchi P1
 games/Tamagotchi/rom.bin,https://archive.org/download/osgdb/osgdb-tamagotchi-2026-12-22.zip/Tamagotchi%2From.bin,12288,3fce172403c27274e59723bbb9f6d8e9,Tamagotchi,,Tamagotchi P1
